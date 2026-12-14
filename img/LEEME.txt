@@ -1,0 +1,1 @@
+Carpeta reservada para guardar imágenes locales del proyecto si se decide descargarlas y reemplazar las imágenes externas.

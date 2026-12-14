@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ponte en contacto con BitLumbre Servicios Informáticos por correo electrónico.">
+    <title>Contacto | BitLumbre</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="index.html" aria-label="BitLumbre, página de inicio">
+                <span class="brand-mark">B</span>
+                <span class="brand-name">BitLumbre <small>Servicios informáticos</small></span>
+            </a>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a class="active" href="contacto.html" aria-current="page">Contacto</a>
+            </nav>
+            <a class="header-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=tecno.ontacto%40gmail.com&amp;su=Consulta%20desde%20BitLumbre" target="_blank" rel="noopener noreferrer">Escríbenos <span aria-hidden="true">↗</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero contact-page-hero">
+            <div class="container page-hero-content">
+                <p class="eyebrow"><span class="eyebrow-line"></span> Contacto</p>
+                <h1>Cuéntanos qué necesita tu equipo</h1>
+                <p>Cuéntanos qué equipo utilizas y qué problema presenta. Puedes preparar el mensaje desde este formulario y enviarlo mediante Gmail.</p>
+            </div>
+        </section>
+
+        <section class="section contact-main">
+            <div class="container contact-grid">
+                <div class="contact-copy">
+                    <p class="eyebrow"><span class="eyebrow-line"></span> Correo electrónico</p>
+                    <h2>Un primer mensaje puede ayudar a identificar el camino</h2>
+                    <p>Este es el correo de contacto de BitLumbre. Los botones abren Gmail con el destinatario preparado para que puedas escribir y enviar tu consulta.</p>
+                    <a class="email-card" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=tecno.ontacto%40gmail.com&amp;su=Consulta%20desde%20BitLumbre" target="_blank" rel="noopener noreferrer">
+                        <span class="email-icon" aria-hidden="true">@</span>
+                        <span><small>Abrir un mensaje en Gmail</small><strong>tecno.ontacto@gmail.com</strong></span>
+                        <span class="email-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <div class="contact-reminder">
+                        <strong>Para explicar mejor tu caso</strong>
+                        <p>Indica qué dispositivo utilizas y qué falla presenta. No incluyas contraseñas ni datos privados.</p>
+                    </div>
+                </div>
+                <div class="contact-visual">
+                    <img src="https://images.pexels.com/photos/33531806/pexels-photo-33531806.jpeg?cs=srgb&amp;dl=pexels-bulat843-1243575272-33531806.jpg&amp;fm=jpg" alt="Técnico revisando un computador portátil en una mesa de trabajo" loading="lazy">
+                    <div class="contact-visual-overlay"><span>BITLUMBRE</span><strong>Soporte claro, tecnología mejor cuidada</strong></div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section contact-form-section" id="formulario">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-line"></span> Formulario de consulta</p>
+                        <h2>Describe el problema de tu equipo</h2>
+                    </div>
+                    <p class="section-intro">Completa los campos. Se abrirá Gmail con el mensaje preparado para que lo revises antes de enviarlo.</p>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-field">
+                        <label for="nombre">Nombre</label>
+                        <input id="nombre" name="nombre" type="text" autocomplete="name" maxlength="90" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="correo">Correo para responderte</label>
+                        <input id="correo" name="correo" type="email" autocomplete="email" maxlength="120" required>
+                    </div>
+                    <div class="form-field form-field-wide">
+                        <label for="asunto">Asunto</label>
+                        <input id="asunto" name="asunto" type="text" maxlength="120" value="Consulta de servicio - BitLumbre" required>
+                    </div>
+                    <div class="form-field form-field-wide">
+                        <label for="mensaje">¿Qué sucede con el equipo?</label>
+                        <textarea id="mensaje" name="mensaje" rows="6" maxlength="1800" placeholder="Ej. Mi computador se apaga cuando abro un programa..." required></textarea>
+                    </div>
+                    <div class="form-submit">
+                        <button class="button button-primary" type="submit">Preparar mensaje en Gmail <span aria-hidden="true">↗</span></button>
+                        <p class="form-note">Gmail se abrirá en otra pestaña. Revisa el mensaje y pulsa Enviar para completar el envío.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a class="brand footer-brand" href="index.html"><span class="brand-mark">B</span><span class="brand-name">BitLumbre <small>Servicios informáticos</small></span></a>
+            <p>Proyecto académico de una empresa ficticia <span class="footer-author">Autor: Andres Mauricio Pidiache</span></p>
+            <span class="footer-copy">© 2026 BitLumbre</span>
+        </div>
+    </footer>
+    <script src="js/contacto.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Carpeta reservada para almacenar copias de seguridad del proyecto.
